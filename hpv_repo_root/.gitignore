@@ -1,0 +1,18 @@
+# Raw data — never commit (participant confidentiality)
+*.dta
+*.sav
+*.csv.bak
+
+# R session/workspace artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Optional: exclude packaged model weights if you'd rather not distribute
+# the trained model directly (uncomment if desired)
+# gb_app_metadata.rds
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
